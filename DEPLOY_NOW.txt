@@ -1,0 +1,64 @@
+🚀 NPS DASHBOARD - INSTANT DEPLOY INSTRUCTIONS
+==============================================
+
+Your dashboard is 100% ready with 499 real NPS records!
+
+DEPLOY IN 2 MINUTES - COPY & PASTE THESE COMMANDS:
+==================================================
+
+Step 1: Open your terminal and run:
+-----------------------------------
+cd /Users/michel.rbeiz/Claude/nps-dashboard
+
+
+Step 2: Go to GitHub and create a new repository:
+-------------------------------------------------
+Open: https://github.com/new
+
+Repository name: nps-dashboard
+Description: Interactive NPS Dashboard with 499 customer feedback records
+Public or Private: Your choice
+DO NOT initialize with README (we already have one)
+
+Click "Create repository"
+
+
+Step 3: Copy the commands GitHub shows you (OR use these):
+----------------------------------------------------------
+# Replace YOUR_USERNAME with your GitHub username
+git remote add origin https://github.com/YOUR_USERNAME/nps-dashboard.git
+git push -u origin main
+
+
+Step 4: Deploy to Vercel:
+-------------------------
+1. Go to: https://vercel.com/new
+2. Sign in with GitHub
+3. Click "Import Git Repository"
+4. Select "nps-dashboard"
+5. Click "Deploy"
+
+DONE! Your dashboard will be live at: https://nps-dashboard-xxxxx.vercel.app
+
+
+ALTERNATIVE: Deploy without GitHub
+===================================
+If you don't want to use GitHub, you can deploy a ZIP file directly to Vercel:
+
+1. Go to: https://vercel.com/new
+2. Click "Deploy from Template" or "Browse Templates"
+3. Or upload the project folder directly
+
+But GitHub integration is recommended for automatic updates.
+
+
+WHAT'S INCLUDED:
+===============
+✅ 499 NPS records from Jan 16 - Mar 15, 2026
+✅ Interactive Marimekko chart
+✅ Filter by category, score, theme, search
+✅ Real-time NPS calculation: -24.8
+✅ Key finding: 11.4% mention deposit/payment issues (57 complaints)
+✅ Fully responsive design with dark mode
+
+Your dashboard is production-ready and will work immediately after deployment!
